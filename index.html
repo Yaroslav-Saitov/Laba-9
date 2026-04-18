@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="Styles.css" />
+    <link rel="stylesheet" href="adaptation.css" />
+    <script src="guessGame.js"></script>
+    <script src="Validate.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+    <header id="header" class="header">
+        <div class="container">
+            <img src="logo.png" alt="logo" class="logo animate__animated animate__fadeInLeft" />
+            <!-- логотип выезжает слева -->
+            <div class="wrapper">
+                <div class="offer animate__animated animate__rotateInDownLeft">
+                    <!-- текст отпускается вниз -->
+                    <h1 class="title animate__animated animate__bounc" id="title">С помощью нас </br>
+                        вы сможете создать то, о чем</h1>
+                    <span class="title__span">желаете!</span>
+                    <p class="offer__text">Наши возможности + опыт позволят Вам
+                        достичь огрмного успеха. Мы верим в вас! И знаем это на
+                        все 100%. Вас не остановить!</p>
+                    <a href="#" class="btn">Узнать больше...</a>
+                </div>
+                <img src="header-img.png" alt="picture" class="desktop" />
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <div class="zagolovockH2">
+            <H2>Что вам необходимо?</H2>
+            <!-- перемещается между блоками -->
+        </div>
+        <div class="wrapper">
+            <div class="t1 t">
+                <!-- блок красится в жёлтый -->
+                <img src="f3.png" alt="picture" class="f" />
+                <!-- увеличивается при наведении -->
+                <h2>Первый блок</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+            <div class="t">
+                <img src="f4.png" alt="picture" class="f" />
+                <!-- увеличивается при наведении -->
+                <h2>Второй блок</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit?</p>
+            </div>
+            <div class="t">
+                <img src="f5.png" alt="picture" class="f" />
+                <!-- увеличивается при наведении -->
+                <h2>Третий блок</h2>
+                <p class="select">Lorem ipsum dolor sit amet consectetur adipisicing elit!</p>
+            </div>
+        </div>
+
+    </div>
+    <div class="booking-form">
+        <div class="lime">
+            <form id="bookingForm" class="survey">
+                <h2 class="z">Бронирование столика</h2>
+                <div class="error-msg" id="nameError"></div>
+                <input type="text" id="guestName" placeholder="Ваше имя" class="pi">
+                <div class="error-msg" id="phoneError"></div>
+                <input type="tel" id="guestPhone" placeholder="Телефон" class="pi">
+                <div class="error-msg" id="guestsError"></div>
+                <input type="number" id="guestsCount" placeholder="Количество гостей" class="pi" min="1" max="20">
+                <div class="error-msg" id="dateError"></div>
+                <input type="date" id="bookingDate" class="pi">
+                <div class="error-msg" id="timeError"></div>
+                <input type="time" id="bookingTime" class="pi">
+                
+                <button type="submit" class="btn">Забронировать</button>
+            </form>
+        </div>
+    </div>
+    <div class="lemon">
+        <div class="lime">
+            <form action="" class="survey">
+                <h2 class="z">Форма заказа обратного звонка</h2>
+                <input type="Name" name="Username" id="Username" placeholder="Имя" class="pi" required>
+                <input type="email" name="E-mail" id="E-mail" placeholder="Введите ваш E-mail" class="pi" required>
+                <input type="tel" name="tel" id="tel" placeholder="Телефон" class="pi" required>
+                <input type="text" name="textarea" id="" placeholder="Какая тема вас интересует?" class="pi" required>
+                <a href="#" class="btn">Отправить Вопрос!</a>
+            </form>
+        </div>
+    </div>
+    <footer>
+        <p class="fin">&copy; Все на этом сайте защищено</p>
+        <!-- при зажатии увеличивается в размере -->
+    </footer>
+</body>
+
+</html>

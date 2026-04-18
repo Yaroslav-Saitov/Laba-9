@@ -1,0 +1,291 @@
+body {
+	font-family: 'Open Sans', sans-serif;
+	color: #201b2d;
+	font-size: 15px;
+	padding: 0;
+	margin: 0;
+}
+
+/*Обнуляющий CSS */
+
+div,
+p,
+input,
+button,
+form,
+span,
+a,
+ul,
+li {
+	box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	margin: 0;
+	font-family: 'Ubuntu', sans-serif;
+	font-weight: 900;
+}
+
+p {
+	line-height: 1.65em;
+}
+
+/*Контейнер, который используется во всех блоках для выравнивания контента по ширине*/
+.container {
+
+	width: 1170px;
+	margin: 0 auto;
+
+}
+
+/*Первый блок*/
+
+.header {
+	/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#7abcff+0,60abf8+44,4096ee+100;Blue+3D+%2314 */
+	background: #7abcff;
+	/* Old browsers */
+	background: -moz-linear-gradient(top, #7abcff 0%, #60abf8 44%, #4096ee 100%);
+	/* FF3.6-15 */
+	background: -webkit-linear-gradient(top, #7abcff 0%, #60abf8 44%, #4096ee 100%);
+	/* Chrome10-25,Safari5.1-6 */
+	background: linear-gradient(to bottom, #7abcff 0%, #60abf8 44%, #4096ee 100%);
+	/* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#7abcff', endColorstr='#4096ee', GradientType=0);
+	/* IE6-9 */
+	color: #fff;
+	padding-top: 60px;
+	padding-bottom: 140px;
+	color: #fff;
+}
+
+/*Оболочка для контента первого блока*/
+.wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+/*Левая часть контента*/
+.offer {
+	width: 700px;
+}
+
+.title {
+	font-size: 30px;
+	font-weight: bold;
+	line-height: 40px;
+	margin-bottom: 10px;
+}
+
+.title__span {
+	font-size: 48px;
+	letter-spacing: 2px;
+	font-family: 'Ubuntu', sans-serif;
+	font-weight: bold;
+}
+
+.offer__text {
+	font-size: 14px;
+	width: 350px;
+	margin-top: 20px;
+	margin-bottom: 40px;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.text {
+	padding: 30px 30px;
+	background-color: coral;
+}
+
+/*Правая часть контента - картинка*/
+.desktop {
+	margin-top: 20px;
+	width: 480px;
+}
+
+/*Кнопка в пером блоке*/
+.btn {
+	width: 350px;
+	height: 55px;
+	color: black;
+	font-size: 16px;
+	font-weight: bold;
+	display: block;
+	text-decoration: none;
+	background-color: #ffd429;
+	padding: 15px 0px;
+	text-align: center;
+	transition: all 0.5s ease;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.btn:hover {
+	background-color: #edc730;
+	cursor: pointer;
+}
+
+.zagolovockH2 {
+	text-align: center;
+	margin: 67px;
+	position: relative;
+	animation-name: tyz;
+	animation-duration: 4s;
+	animation-iteration-count: infinite;
+}
+
+
+
+@keyframes tyz {
+	0% {
+		left: 0px;
+		top: 0px;
+
+	}
+
+	25% {
+		left: -400px;
+		top: 0px;
+
+	}
+
+	50% {
+		left: 0px;
+		top: 0px;
+
+	}
+
+	75% {
+		left: 400px;
+		top: 0px;
+	}
+
+	100% {
+		left: 0px;
+		top: 0px;
+
+	}
+}
+
+.t {
+	text-align: center;
+	width: 30%;
+	margin-top: 50px
+}
+
+.t1 {
+	-webkit-animation-name: example;
+	/* Safari 4.0 - 8.0 */
+	-webkit-animation-duration: 4s;
+	/* Safari 4.0 - 8.0 */
+	animation-name: example;
+	animation-duration: 4s;
+}
+
+/* Safari 4.0 - 8.0 */
+@-webkit-keyframes example {
+	from {
+		background-color: rgb(255, 255, 255);
+	}
+
+	to {
+		background-color: yellow;
+	}
+}
+
+/* Standard syntax */
+@keyframes example {
+	from {
+		background-color: rgb(255, 255, 255);
+	}
+
+	to {
+		background-color: yellow;
+	}
+}
+
+.lemon {
+	background: hsl(185, 77%, 91%);
+}
+
+.lime {
+	width: 1170px;
+	margin: 0 auto;
+}
+
+.booking-form {
+	background: hsl(186, 84%, 80%);
+
+}
+
+
+.survey {
+	display: block;
+	justify-items: center;
+	padding-top: 100px;
+}
+
+.pi {
+	width: 350px;
+	height: 55px;
+	font-weight: bold;
+	display: block;
+	padding: 10px 0px 10px 20px;
+	text-align: left;
+	margin: 20px 0px;
+}
+
+.z {
+	padding: 0px 0 10px 0;
+}
+
+footer {
+	background: #7abcff;
+	/* Old browsers */
+	background: -moz-linear-gradient(top, #7abcff 0%, #60abf8 44%, #4096ee 100%);
+	/* FF3.6-15 */
+	background: -webkit-linear-gradient(top, #7abcff 0%, #60abf8 44%, #4096ee 100%);
+	/* Chrome10-25,Safari5.1-6 */
+	background: linear-gradient(to bottom, #7abcff 0%, #60abf8 44%, #4096ee 100%);
+	/* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#7abcff', endColorstr='#4096ee', GradientType=0);
+	/* IE6-9 */
+	color: #fff;
+	text-align: center;
+	height: 100px;
+	padding-top: 67px;
+}
+
+footer:active {
+	height: 300px;
+}
+
+.f {
+	transition: all 1s ease;
+}
+
+.f:hover {
+	width: 200px;
+}
+
+.fin {
+	transition: all 1s ease;
+}
+
+.fin:active {
+	font-size: 100px;
+}
+
+.error-msg {
+	font-style: italic;
+}
+
+.invalid {
+	font-style: italic;
+	color: red;
+	font-size: 14px;
+}

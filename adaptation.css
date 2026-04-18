@@ -1,0 +1,39 @@
+/* Extra large devices (large desktops, 1200px and up)*/
+@media screen and (max-width: 1200px) {
+
+    .container {
+        width: 60%;
+    }
+
+    .wrapper {
+        gap: 20px;
+
+    }
+
+    .desktop {
+        width: 50%
+    }
+
+    .zagolovockH2 {
+        animation-iteration-count: 0;
+    }
+}
+
+/* Large devices (desktops, 992px and up)*/
+@media screen and (max-width: 992px) {}
+
+/* Medium devices (tablets, 768px and up)*/
+@media screen and (max-width: 768px) {
+    .container {
+        width: 70%;
+    }
+    .wrapper{
+        flex-direction: column;
+    }
+    .lime{
+        margin-left: -230px;
+    }
+    .lemon{
+        width: 100%;
+    }
+}
